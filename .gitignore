@@ -1,0 +1,32 @@
+# VSCode settings
+.vscode/
+
+# fichiers objets
+*.o
+*.save //README.md.save
+
+
+# exécutables
+server
+client
+
+# fichiers de log
+*.db
+.resa1/users.db
+.resa1/banned_users.db
+
+
+# Fichiers temporaires de test
+*.txt
+
+#fichiers d'historique et fichiers partagés
+.resa1/history/*
+.resa1/files/*
+.resa1/inbox/*
+
+# Garder les dossiers vides dans Git
+!.resa1/files/.gitkeep
+!.resa1/history/.gitkeep
+!.resa1/inbox/.gitkeep
+
+
